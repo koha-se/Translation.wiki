@@ -20,3 +20,20 @@ Köad reservation. Den här översättningen har diskuterats sedan nätverket va
 **recall**
 
 Termer som används är återkrav, göra ett återkrav eller återkräva beroende på sammanhang. Termen används när en bok är utlånad på lång lånetid men kan krävas tillbaka efter ett visst datum av biblioteket om en annan låntagare vill låna boken.
+
+## Ordlista
+
+### A
+**Acquisition** - inköp eller förvärv
+Inköp används konsekvent i OPAC. Förvärv kan användas vid behov enbart i personalklienten.
+
+**Available** - tillgänglig
+
+### B
+**Batch** – sats (substantiv)/satsvis
+
+**bibliographic record count**- antal bibliografiska poster
+
+**biblionumber** – biblionummer INTE postnummer
+
+**Bundle** - paket
