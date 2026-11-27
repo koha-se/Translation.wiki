@@ -24,16 +24,52 @@ Termer som används är återkrav, göra ett återkrav eller återkräva beroend
 ## Ordlista
 
 ### A
-**Acquisition** - inköp eller förvärv
+**acquisition** - inköp eller förvärv
 Inköp används konsekvent i OPAC. Förvärv kan användas vid behov enbart i personalklienten.
 
-**Available** - tillgänglig
+**available** - tillgänglig
 
 ### B
-**Batch** – sats (substantiv)/satsvis
+**batch** – sats (substantiv)/satsvis
 
 **bibliographic record count**- antal bibliografiska poster
 
 **biblionumber** – biblionummer INTE postnummer
 
-**Bundle** - paket
+**bundle** - paket
+
+### C
+**cancel **– avbryt eller ta bort
+Vilken term som används varierar beroende på sammanhang 
+
+**cart **– minneslista INTE vagn
+
+**cash register** - kassaregister
+
+**cashup **– avstämmning (av kassa)
+
+**check out /check in** - utlån / återlämning
+
+**circulation **– cirkulation INTE utlån
+
+**City **- ort
+
+**Collection **- avdelning
+
+**collection code** - avdelning
+
+**consent **– medgivande INTE jag samtycker
+
+**Contract **- avtal
+
+**copyright date** - utgivningsår
+
+**course reserves** - kurslistor
+
+**current library** – aktuellt bibliotek
+
+**credit type** - krediteringstyp
+
+**curbside pickup** - upphämtning
+
+### D
