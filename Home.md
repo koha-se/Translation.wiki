@@ -11,6 +11,10 @@ Satsvis eller sats används beroende på innebörd. Batch item modification öve
 
 Cirkulation används då det är ett vidare begrepp och omfattar samtliga lånetransaktioner. Används när det inte är specificerat om det gäller utlån, omlån eller återlämning.
 
+**current library och holdning library**
+
+Båda termerna översätts med "aktuellt bibliotek".
+
 **fill hold**
 
 **pending hold**
