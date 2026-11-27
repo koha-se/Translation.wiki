@@ -91,3 +91,124 @@ Vilken term som används varierar beroende på sammanhang
 **enable(d)** - aktivera(d) INTE påslagen
 
 **F**
+**Fines** - avgift/avgifter eller övertidsavgift INTE böter
+
+**Fund**- budgetställe
+
+### G
+**gone no address** - ogiltig adress
+
+**guarantor** – vårdnadshavare
+
+### H
+**holding(s)** - bestånd
+
+**holding library** - aktuellt bibliotek
+
+**holds** - reservationer
+
+**hold(s) filled** - infångad reservation INTE reserverat exemplar tillgängligt
+
+**home library** - hembibliotek
+
+### I
+**identity provider** - identitetsleverantör
+
+**in transit** - under transport
+
+**item** - exemplar
+
+**item record** - exemplarpost
+
+**itemtype** - exemplartyp
+
+**interlibrary loan request** – fjärrlånebeställning eller fjärrlån
+
+### J
+### K
+### L
+**late orders** - sena beställningar
+
+**library card** – lånekort INTE bibliotekskort
+
+**lost** – förkommen eller saknas 
+
+**lost status**
+### M
+**modify** - redigera INTE ändra eller modifiera
+
+### N
+**non-public note** - intern anmärkning
+
+### O
+**Order** – beställ eller beställning
+
+**Overdue** - försenad
+
+### P
+**parent/child** - övergripande/underliggande
+
+**patron** - låntagare
+
+**pending hold**
+
+**pick up** - hämta
+
+**pick-up location** – avhämtningsbibliotek INTE hämtbibliotek
+
+**plugin** - plugin
+
+**priority** - köplats
+
+**public list** - offentlig lista
+
+**publication place**  - förlagsort
+
+**publisher** - förlag
+
+**publisher location** -  förlagsort
+
+### Q
+
+### R
+**recall** - återkrav/återkräva
+
+**record** – post eller katalogpost
+
+**renew** - låna om
+
+**renewal** - omlån
+
+**restricted** - spärrad
+
+**resume** - återuppta
+
+**routing list** - mottagarlista
+
+### S
+**shelving location** - placering
+
+**slot** - tidsspann
+
+**Sub field (MARC)** - delfält - rekommenderas av KB INTE underliggande fält
+
+**suppress/suppressed** - dölj/dolda
+
+**suspend** – pausa
+
+**system preference** – systeminställning INTE systempreferens
+
+### T
+**train**
+
+**trigger** - regel
+
+### U
+**user ID** – användarnamn INTE användar-ID
+
+### V
+
+### W
+withdrawn 
+
+### X Y Z
