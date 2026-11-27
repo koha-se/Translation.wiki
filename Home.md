@@ -39,7 +39,7 @@ Inköp används konsekvent i OPAC. Förvärv kan användas vid behov enbart i pe
 **bundle** - paket
 
 ### C
-**cancel **– avbryt eller ta bort
+**cancel ** – avbryt eller ta bort
 Vilken term som används varierar beroende på sammanhang 
 
 **cart **– minneslista INTE vagn
@@ -50,17 +50,17 @@ Vilken term som används varierar beroende på sammanhang
 
 **check out /check in** - utlån / återlämning
 
-**circulation **– cirkulation INTE utlån
+**circulation ** – cirkulation INTE utlån
 
-**City **- ort
+**city ** - ort
 
-**Collection **- avdelning
+**collection **- avdelning
 
 **collection code** - avdelning
 
-**consent **– medgivande INTE jag samtycker
+**consent ** – medgivande INTE jag samtycker
 
-**Contract **- avtal
+**contract ** - avtal
 
 **copyright date** - utgivningsår
 
