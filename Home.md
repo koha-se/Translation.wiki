@@ -39,28 +39,28 @@ Inköp används konsekvent i OPAC. Förvärv kan användas vid behov enbart i pe
 **bundle** - paket
 
 ### C
-**cancel ** – avbryt eller ta bort
+**cancel** – avbryt eller ta bort
 Vilken term som används varierar beroende på sammanhang 
 
-**cart **– minneslista INTE vagn
+**cart**– minneslista INTE vagn
 
 **cash register** - kassaregister
 
-**cashup **– avstämmning (av kassa)
+**cashup**– avstämmning (av kassa)
 
 **check out /check in** - utlån / återlämning
 
-**circulation ** – cirkulation INTE utlån
+**circulation** – cirkulation INTE utlån
 
-**city ** - ort
+**city** - ort
 
-**collection **- avdelning
+**collection**- avdelning
 
 **collection code** - avdelning
 
-**consent ** – medgivande INTE jag samtycker
+**consent** – medgivande INTE jag samtycker
 
-**contract ** - avtal
+**contract** - avtal
 
 **copyright date** - utgivningsår
 
@@ -73,3 +73,21 @@ Vilken term som används varierar beroende på sammanhang
 **curbside pickup** - upphämtning
 
 ### D
+**debit type** - debiteringstyp
+
+**delete** - ta bort eller borttagning INTE radera
+
+**department** – institution INTE fakultet
+
+**desk** - informationsdisk
+
+**digest** - sammanställning
+
+**discharge** (verb) – stryka eller godkänn begäran om borttagning (av låntagarkonto) 
+
+**discharge** (substantiv) - borttagning
+
+### E
+**enable(d)** - aktivera(d) INTE påslagen
+
+**F**
