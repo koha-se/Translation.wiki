@@ -1,0 +1,18 @@
+## Ordlista för översättare
+Ordlistan är ett arbetsverktyg för översättningsgruppen. Du som deltar i översättningsarbetet kan redigera och lägga till termer.
+
+## Begrepp och uttryck
+
+**batch**
+Satsvis eller sats används beroende på innebörd. Batch item modification översätts till Redigera exemplar satsvis, medan ...items in a single item modification batch översätts till exemplar i en enda redigeringssats.
+
+**circulation**
+Cirkulation används då det är ett vidare begrepp och omfattar samtliga lånetransaktioner. Används när det inte är specificerat om det gäller utlån, omlån eller återlämning.
+
+**fill hold**
+
+**pending hold**
+Köad reservation. Den här översättningen har diskuterats sedan nätverket var nytt och nu (2025) gör vi ett försök att använda begreppet "köad reservation". Alltså en reservation som ännu inte är infångad till en låntagare.
+
+**recall**
+Termer som används är återkrav, göra ett återkrav eller återkräva beroende på sammanhang. Termen används när en bok är utlånad på lång lånetid men kan krävas tillbaka efter ett visst datum av biblioteket om en annan låntagare vill låna boken.
