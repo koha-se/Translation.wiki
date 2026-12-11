@@ -25,6 +25,10 @@ Båda termerna översätts med "aktuellt bibliotek". Kohamanualen använder båd
 
 Handlar om när det finns flera filialer, exempelvis inom en kommun eller ett samarbete, där man vill att en utlånad bok på bibliotek A och som återlämnas på bibliotek B, stannar på bibliotek B i stället för att skickas tillbaka till bibliotek A. Översätts med "flytande bestånd".
 
+**linked accounts**
+
+När man vill sammankoppla låntagarkonton utan att göra det hierarkiskt (som med barn-vårdnadshavare), tex Anna kan hämta material för Myrans förskola eller Pelle ska hämta för Pärlans församling. Ny funktion från 26.11. Mötet diskuterade och beslutade för att testa "sammankopplade låntagare". Om det blir för långt eller krångligt när det sedan används så tar vi en ny diskussion.
+
 **pending hold**
 
 Köad reservation. Den här översättningen har diskuterats sedan nätverket var nytt och nu (2025) gör vi ett försök att använda begreppet "köad reservation". Alltså en reservation som ännu inte är infångad till en låntagare. Gäller i första hand i OPAC/mot låntagare.
