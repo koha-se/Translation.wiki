@@ -94,7 +94,7 @@ Vilken term som används varierar beroende på sammanhang
 ### E
 **enable(d)** - aktivera(d) INTE påslagen
 
-**F**
+### F
 **Fines** - avgift/avgifter eller övertidsavgift INTE böter
 
 **Fund**- budgetställe
