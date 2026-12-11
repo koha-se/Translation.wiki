@@ -13,7 +13,7 @@ Cirkulation används då det är ett vidare begrepp och omfattar samtliga lånet
 
 **current library och holdning library**
 
-Båda termerna översätts med "aktuellt bibliotek".
+Båda termerna översätts med "aktuellt bibliotek". Kohamanualen använder båda termerna för fält 952$b.
 
 **fill hold**
 
