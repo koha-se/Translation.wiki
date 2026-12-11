@@ -12,6 +12,7 @@ Satsvis eller sats används beroende på innebörd. Batch item modification öve
 Cirkulation används då det är ett vidare begrepp och omfattar samtliga lånetransaktioner. Används när det inte är specificerat om det gäller utlån, omlån eller återlämning.
 
 **circulation trigger**
+
 Ny funktion i 26.11. En del av det som tidigare var låneregler finns nu på en egen sida. Denna översätts med "Regler för försenade lån" och varianter på det. Bara "trigger" översätts med "regel".
 
 **current library och holdning library**
