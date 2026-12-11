@@ -29,6 +29,10 @@ Handlar om när det finns flera filialer, exempelvis inom en kommun eller ett sa
 
 När man vill sammankoppla låntagarkonton utan att göra det hierarkiskt (som med barn-vårdnadshavare), tex Anna kan hämta material för Myrans förskola eller Pelle ska hämta för Pärlans församling. Ny funktion från 26.11. Mötet diskuterade och beslutade för att testa "sammankopplade låntagare". Om det blir för långt eller krångligt när det sedan används så tar vi en ny diskussion.
 
+**modify, edit etc**
+
+För att vara konsekventa har översättningsgruppen valt att alltid översätta med "redigera" eller "redigering". Vi använder inte "ändring" eller "modifikation", även om det på engelska kan stå "modify", "edit" etc. 
+
 **pending hold**
 
 Köad reservation. Den här översättningen har diskuterats sedan nätverket var nytt och nu (2025) gör vi ett försök att använda begreppet "köad reservation". Alltså en reservation som ännu inte är infångad till en låntagare. Gäller i första hand i OPAC/mot låntagare.
@@ -36,6 +40,10 @@ Köad reservation. Den här översättningen har diskuterats sedan nätverket va
 **recall**
 
 Termer som används är "återkrav", "göra ett återkrav" eller "återkräva" beroende på sammanhang. Termen används när en bok är utlånad på lång lånetid men kan krävas tillbaka efter ett visst datum av biblioteket om en annan låntagare vill låna boken.
+
+**restriction vs block**
+
+"Restriction" översätts med "begränsning" och "block" med "spärr". En begränsning är mjukare än en spärr och kan rundas av personal, beroende på inställningar.
 
 **return date** 
 
