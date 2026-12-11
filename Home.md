@@ -21,6 +21,7 @@ Båda termerna översätts med "aktuellt bibliotek". Kohamanualen använder båd
 **fill hold**
 
 **library floats**
+
 Handlar om när det finns flera filialer, exempelvis inom en kommun eller ett samarbete, där man vill att en utlånad bok på bibliotek A och som återlämnas på bibliotek B, stannar på bibliotek B i stället för att skickas tillbaka till bibliotek A. Översätts med "flytande bestånd".
 
 **pending hold**
@@ -36,18 +37,23 @@ Termer som används är "återkrav", "göra ett återkrav" eller "återkräva" b
 Avser det faktiska datumet ett material återlämnades i systemet och inte det angivna återlämningsdatumet. Översätts med "återlämnat datum [tex 1 jan]" eller liknande.
 
 **rotating collection**
+
 Handlar om man har ett specifikt bokpaket (temapaket, sommarläsning) som ska till ett visst bibliotek för en period, för att sedan cirkulera eller upplösas. Översätts med "roterande samling".
 
 **rota** 
+
 "Rota" är schemat som man skapar för varje beståndsrotation där man anger namn, annan info samt ett antal etapper. Varje etapp är ett bibliotek, hur länge materialet ska stanna där och i vilken ordning det ska cirkulera. Översätts med "rotationsschema".
 
 **self-renewal**
+
 När en låntagare kan förnya låntagarkontots giltighetstid. Det kan antingen göras av personal eller så tillåter man låntagare att själv göra det via OPAC. Översätts med "förnyelse av låntagarkonto" eller varianter.
 
 **skeleton**
+
 Termen ska inte översättas alls, men översätt gärna meningarna där det ingår i. Om man är bekant med skeleton i programmeringssammanhang så förstår man vad det är och det blir mer förvirrande om vi hittar på en ny översättning.
 
 **stockrotation**
+
 Handlar om att automatiskt se till att nya eller populära böcker cirkulerar bland alla bibliotek enligt ett fast schema. Översätts med "beståndsrotation".
 
 ## Ordlista
