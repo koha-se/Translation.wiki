@@ -70,15 +70,16 @@ Inköp används konsekvent i OPAC. Förvärv kan användas vid behov enbart i pe
 
 **bibliographic record count**- antal bibliografiska poster
 
-**biblionumber** – biblionummer INTE postnummer
+**biblionumber** – biblionummer, INTE postnummer
 
 **bundle** - paket
 
 ### C
 **cancel** – avbryt eller ta bort
+
 Vilken term som används varierar beroende på sammanhang 
 
-**cart**– minneslista INTE vagn
+**cart**– minneslista, INTE vagn
 
 **cash register** - kassaregister
 
@@ -86,9 +87,9 @@ Vilken term som används varierar beroende på sammanhang
 
 **check out /check in** - utlån / återlämning
 
-**circulation** – cirkulation INTE utlån
+**circulation** – cirkulation, INTE utlån
 
-**circulation trigger** - regler för försenade lån eller varianter på det
+**circulation trigger** - regler för försenade lån (eller varianter på det)
 
 **city** - ort
 
@@ -96,7 +97,7 @@ Vilken term som används varierar beroende på sammanhang
 
 **collection code** - avdelning
 
-**consent** – medgivande INTE jag samtycker
+**consent** – medgivande, INTE "jag samtycker"
 
 **contract** - avtal
 
@@ -113,23 +114,23 @@ Vilken term som används varierar beroende på sammanhang
 ### D
 **debit type** - debiteringstyp
 
-**delete** - ta bort eller borttagning INTE radera
+**delete** - "ta bort" eller "borttagning", INTE "radera"
 
-**department** – institution INTE fakultet
+**department** – institution, INTE fakultet
 
 **desk** - informationsdisk
 
 **digest** - sammanställning
 
-**discharge** (verb) – stryka eller godkänn begäran om borttagning (av låntagarkonto) 
+**discharge** (verb) – "stryka" eller "godkänn begäran om borttagning" (av låntagarkonto) 
 
 **discharge** (substantiv) - borttagning
 
 ### E
-**enable(d)** - aktivera(d) INTE påslagen
+**enable(d)** - aktivera(d), INTE påslagen
 
 ### F
-**Fines** - avgift/avgifter eller övertidsavgift INTE böter
+**Fines** - "avgift/avgifter" eller "övertidsavgift", INTE "böter"
 
 **Fund**- budgetställe
 
@@ -145,7 +146,7 @@ Vilken term som används varierar beroende på sammanhang
 
 **holds** - reservationer
 
-**hold(s) filled** - infångad reservation INTE reserverat exemplar tillgängligt
+**hold(s) filled** - "infångad reservation", INTE "reserverat exemplar tillgängligt"
 
 **home library** - hembibliotek
 
@@ -167,27 +168,27 @@ Vilken term som används varierar beroende på sammanhang
 ### L
 **late orders** - sena beställningar
 
-**library card** – lånekort INTE bibliotekskort
+**library card** – lånekort, INTE bibliotekskort
 
 **library floats** - flytande bestånd
 
 **linked accounts** - sammankopplade låntagare
 
-**lost** – förkommen eller saknas 
+**lost** – "förkommen" eller "saknas" 
 
 **lost status**
 
 ### M
 
-**modify** - redigera INTE ändra eller modifiera
+**modify** - "redigera", INTE "ändra" eller "modifiera"
 
 ### N
 **non-public note** - intern anmärkning
 
 ### O
-**Order** – beställ eller beställning
+**order** – beställ eller beställning
 
-**Overdue** - försenad
+**overdue** - försenad
 
 ### P
 **parent/child** - övergripande/underliggande
@@ -202,7 +203,7 @@ Vilken term som används varierar beroende på sammanhang
 
 **pick up** - hämta
 
-**pick-up location** – avhämtningsbibliotek INTE hämtbibliotek
+**pick-up location** – avhämtningsbibliotek, INTE hämtbibliotek
 
 **plugin** - plugin
 
@@ -254,13 +255,13 @@ Vilken term som används varierar beroende på sammanhang
 
 **stockrotation** - beståndsrotation
 
-**sub field (MARC)** - delfält - rekommenderas av KB INTE underliggande fält
+**sub field (MARC)** - delfält - rekommenderas av KB, INTE underliggande fält
 
 **suppress/suppressed** - dölj/dolda
 
 **suspend** – pausa
 
-**system preference** – systeminställning INTE systempreferens
+**system preference** – systeminställning, INTE systempreferens
 
 ### T
 **train** - tåg
@@ -268,7 +269,7 @@ Vilken term som används varierar beroende på sammanhang
 **trigger** - regel
 
 ### U
-**user ID** – användarnamn INTE användar-ID
+**user ID** – användarnamn, INTE användar-ID
 
 ### V
 
